@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080d25">
+<meta name="description" content="A little midnight-blue universe made with love for Vanya, on her 16th birthday.">
+<title>For Vanya — Your Little Universe</title>
+<style>
+:root{--night:#080d25;--night2:#11183b;--lav:#cbbcff;--lav2:#9f8de8;--pink:#f1c9e8;--white:#fbf8ff;--muted:#c9c4e4;--gold:#f7dfaa;--line:#a89cdd66}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% 0%,#29275f 0%,#111735 39%,#080d25 80%);color:var(--white);font-family:Georgia,"Times New Roman",serif;min-height:100vh;overflow-x:hidden}
+#stars{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}.star{position:absolute;width:2px;height:2px;border-radius:50%;background:#fff;opacity:.7;animation:twinkle 3s infinite ease-in-out alternate}@keyframes twinkle{to{opacity:.15;transform:scale(.55)}}
+main{position:relative;z-index:1;max-width:850px;margin:auto;padding:22px 18px 70px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;color:var(--muted);font:11px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase}.pill{border:1px solid #766eaa;border-radius:30px;padding:8px 12px;color:#e4dafa;white-space:nowrap}
+.hero{min-height:78vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:55px 8px 40px}.moon{width:105px;height:105px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff9f0,#d7c9ff 40%,#9487d7 75%);box-shadow:0 0 35px #b5a6ff88,0 0 100px #9b8bff33;margin-bottom:30px;position:relative;animation:float 5s ease-in-out infinite}.moon:after{content:"";position:absolute;width:95px;height:95px;border-radius:50%;background:#171b43;left:28px;top:-9px}@keyframes float{50%{transform:translateY(-9px)}}
+.eyebrow{font:11px Arial,sans-serif;letter-spacing:4px;color:var(--lav);text-transform:uppercase}.hero h1{font-size:clamp(42px,9vw,76px);line-height:1.02;font-weight:normal;margin:18px 0 12px}.hero h1 em{color:var(--pink);font-weight:normal}.sub{font-size:18px;color:var(--muted);line-height:1.7;max-width:570px}.cta,button{border:0;cursor:pointer;border-radius:30px;padding:13px 21px;background:linear-gradient(120deg,#d8caff,#f1c9e8);color:#1b183c;font-weight:bold;font-size:14px;box-shadow:0 8px 28px #b8a6ff33;transition:.2s}.cta{margin-top:28px}.cta:hover,button:hover{transform:translateY(-2px);filter:brightness(1.08)}button:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+section{margin:26px 0;padding:27px 23px;border:1px solid #8b83bf55;border-radius:22px;background:linear-gradient(145deg,#20264dce,#101630ed);box-shadow:0 18px 50px #0002;backdrop-filter:blur(8px)}h2{font-weight:normal;font-size:clamp(25px,5vw,32px);margin:0 0 10px;color:#f5eaff}h3{font-weight:normal;color:var(--pink);font-size:21px;margin:0 0 8px}.intro{color:var(--muted);line-height:1.8;margin:0 0 20px}.countdown{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:20px 0}.time{min-width:72px;padding:12px 8px;border-radius:15px;background:#080d25aa;border:1px solid #9d91d455;text-align:center}.time b{display:block;font-size:25px;color:var(--lav)}.time small{font:10px Arial,sans-serif;color:var(--muted);letter-spacing:1px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.reason{min-height:100px;border:1px solid var(--line);border-radius:16px;background:#171d40;padding:13px 9px;color:var(--lav);font-size:23px;line-height:1.3}.reason span{display:block;font:11px Arial,sans-serif;color:var(--muted);margin-top:7px}.reason.open{background:#302955;border-color:var(--pink);color:white}.reason.open span{font:13px Georgia,serif;line-height:1.45;color:#fff}
+.envelopes{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.env{padding:17px 12px;border:1px solid var(--line);background:#171d40;border-radius:16px;text-align:center;color:#f6eaff;min-height:105px}.env .ico{font-size:30px;display:block;margin-bottom:9px}.env small{display:block;color:var(--muted);margin-top:6px;font:11px Arial,sans-serif}.note{display:none;margin-top:15px;padding:19px;border-left:2px solid var(--pink);background:#090e28aa;color:#f6eaff;line-height:1.85;border-radius:0 12px 12px 0}.note.show{display:block;animation:fade .35s}@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.sky{height:220px;position:relative;border-radius:18px;overflow:hidden;background:radial-gradient(ellipse at 50% 70%,#37315f,#101632 70%)}.skyline{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}.dot{position:absolute;width:12px;height:12px;padding:0;border-radius:50%;background:#fff5cf;box-shadow:0 0 15px #fff,0 0 28px #cbbcff;min-width:12px}.skymsg{margin-top:13px;color:var(--muted);text-align:center;font-size:14px;line-height:1.7;min-height:44px}
+.voicebox{padding:17px;border-radius:16px;background:#090e28aa;border:1px solid #8b83bf55}.voicebox p{color:var(--muted);line-height:1.8}.status{font:12px Arial,sans-serif;color:var(--lav);margin:10px 0}.controls{display:flex;gap:9px;flex-wrap:wrap}.secondary{background:#272b55;color:#f2eaff;border:1px solid #9289c4;box-shadow:none}.birthday{font-size:65px;text-align:center;margin:8px}.cake{font-size:70px;text-align:center;filter:drop-shadow(0 0 18px #d8caff66)}.finaltext{text-align:center;line-height:1.95;font-size:18px;color:#eee8ff}.signature{text-align:center;color:var(--pink);font-size:22px;font-style:italic;margin-top:18px}.footer{text-align:center;color:#aaa5c8;font:11px Arial,sans-serif;letter-spacing:1px;line-height:1.8;margin-top:35px}.tiny{font:11px Arial,sans-serif;color:#b8b2d3;line-height:1.7}.center{text-align:center}.divider{height:1px;background:linear-gradient(90deg,transparent,#a89cdd77,transparent);margin:20px 0}.smallcaps{font:10px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase;color:var(--lav)}
+@media(max-width:520px){main{padding:18px 13px 50px}.grid{grid-template-columns:repeat(2,1fr)}section{padding:22px 16px}.hero{min-height:72vh}.envelopes{grid-template-columns:1fr 1fr}.top{font-size:9px;letter-spacing:1px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="stars" aria-hidden="true"></div>
+<main>
+  <div class="top"><span>Somewhere under the same sky</span><span class="pill">21 · 02 · 2027</span></div>
+  <header class="hero">
+    <div class="moon" aria-hidden="true"></div>
+    <div class="eyebrow">A little universe, made only for you</div>
+    <h1>HAPPY 16TH<br><em>BIRTHDAY CUTEO</em></h1>
+    <p class="sub">TO MY CUTEO — I may not be beside you physically, but I want you to have a little space that reminds you how much I love you, how badly I need you, and how special you are really to me.</p>
+    <button class="cta" onclick="document.getElementById('welcome').scrollIntoView({behavior:'smooth'})">Come in, birthday girl&nbsp; ✦</button>
+  </header>
+
+  <section id="welcome">
+    <div class="eyebrow">Chapter 01 · Before anything else</div>
+    <h2>To my favourite CUTEO,</h2>
+    <p class="intro">Today is ur day bacha and ur day is my biggest day so i have tried my best ig to make this day and this year special and memorable for you<br><br>Tia u have held a very precious position in my life and trust me u r the best for this role and together we are perfect<br><br>aaj ka ye din sirf solely thumare ke liye special nhi hai balki ye jitna special thumare ke kiye hai n utna hee special mere ke liye bhi hai aur sath mai humari families ke liye bhi because today was the day when an angel was born a devi was sent by god especially for me and i was aware for 17 years ki the gurl of my dreams has already been born and was hidden in my own family but 31st july was the day when i became eligible to have you and god gave me power to gotch u and see within 2 days i got u and in no time all my dreams turned into reality i was searching for a female bestie with benefits and u was searching me as a hubby and we mutually got both<br><br>hn ik i am not physically with you but i will try my best to be still with u in ur every moment sweetheart<br><br>Sixteen is a whole new chapter, CUTEO. I hope it is kind to you. I hope you discover new things, laugh until your cheeks and stomach hurts, feel proud of yourself, and never forget how much i love you.</p>
+    <div class="divider"></div>
+    <div class="smallcaps center">Counting down to your special day</div>
+    <div class="countdown" id="countdown" aria-live="polite">
+      <div class="time"><b id="days">--</b><small>DAYS</small></div><div class="time"><b id="hours">--</b><small>HOURS</small></div><div class="time"><b id="minutes">--</b><small>MINUTES</small></div><div class="time"><b id="seconds">--</b><small>SECONDS</small></div>
+    </div>
+    <p class="tiny center">The countdown is set for 21 February 2027, at midnight in India. When the day arrives, it becomes your birthday celebration. ♡</p>
+  </section>
+
+  <section>
+    <div class="eyebrow">Chapter 02 · Sixteen little reminders</div>
+    <h2>16 THINGS THAT I LOVE ABOUT YOU</h2>
+    <p class="intro">Tap each star, CUTEO. These are 16 little things that I love about you. ♡</p>
+    <div class="grid" id="reasons"></div>
+  </section>
+
+  <section>
+    <div class="eyebrow">Chapter 03 · For the days in between</div>
+    <h2>Letters for your little moments</h2>
+    <p class="intro">Open one whenever you need a reminder, a smile, or a little comfort. No special occasion required. ♡</p>
+    <div class="envelopes" id="envelopes"></div>
+    <div class="note" id="letter" aria-live="polite"></div>
+  </section>
+
+  <section>
+    <div class="eyebrow">Chapter 04 · Our little universe</div>
+    <h2>Seven stars, seven wishes</h2>
+    <p class="intro">Pick a glowing star. I tucked a wish for you behind each one. If I could ask the universe for anything today, it would be that life gives you a thousand reasons to feel happy and hopeful.</p>
+    <div class="sky" id="sky">
+      <svg class="skyline" viewBox="0 0 600 220" preserveAspectRatio="none" aria-hidden="true"><path d="M110 65 L210 130 L300 45 L395 125 L490 60" stroke="#cbbcff" stroke-width="1.3" fill="none" opacity=".65"/><path d="M210 130 L300 45" stroke="#f1c9e8" stroke-width="1" fill="none" opacity=".5"/></svg>
+    </div>
+    <div class="skymsg" id="skymsg" aria-live="polite">The sky is full of little wishes. Tap a glowing star to reveal yours. ✨</div>
+  </section>
+
+
+  <section>
+    <div class="eyebrow">Chapter 06 · Your birthday finale</div>
+    <h2 class="center">Make a wish, CUTEO</h2>
+    <div class="cake" aria-hidden="true">🎂</div>
+    <p class="finaltext">Vanya, I hope sixteen is beautiful to you.<br><br>I hope you wake up excited about the little things. I hope you find courage when something feels difficult, patience when life gets confusing, and people who make you feel safe to be yourself. I hope you keep discovering how capable, thoughtful, and wonderful you are.<br><br>And for us, I hope there are more conversations, more laughter, more little moments to look forward to, and one day, a birthday hug that doesn't have to travel through a screen.<br><br>Until then, whenever the distance feels a little too big, look up at the night sky. Somewhere beneath that same sky, I'm wishing you the happiest birthday and all the good things life can bring.<br><br>Thank you for being my CUTEO. I'm really glad I get to call you mine to celebrate today. ♡</p>
+    <div class="center" style="margin-top:20px"><button id="wish">Tap to make your birthday wish ✨</button></div>
+    <div class="note center" id="wishnote">Close your eyes for a second, CUTEO. Make your biggest wish, and don't make it smaller just because it feels far away. I hope life surprises you in the loveliest ways. And I hope I get to celebrate many more birthdays with you. ♡</div>
+    <div class="signature">With all my love,<br>your person ♡</div>
+  </section>
+  <div class="footer">A LITTLE UNIVERSE MADE WITH LOVE FOR VANYA SAXENA<br>21 FEBRUARY 2027 · ALWAYS UNDER THE SAME SKY ✦</div>
+</main>
+<script>
+const starLayer=document.getElementById('stars');
+for(let i=0;i<115;i++){const s=document.createElement('i');s.className='star';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.animationDelay=(Math.random()*4)+'s';s.style.opacity=(.2+Math.random()*.7);starLayer.appendChild(s)}
+// India-local midnight on 21 February 2027 (UTC+05:30).
+const target=new Date('2027-02-21T00:00:00+05:30');
+function tick(){const diff=target-new Date();if(diff<=0){document.getElementById('countdown').innerHTML='<div class="eyebrow">IT’S YOUR DAY, VANYA! ♡</div>';return}const d=Math.floor(diff/86400000),h=Math.floor(diff/3600000)%24,m=Math.floor(diff/60000)%60,s=Math.floor(diff/1000)%60;[['days',d],['hours',h],['minutes',m],['seconds',s]].forEach(([id,v])=>document.getElementById(id).textContent=String(v).padStart(2,'0'))}
+tick();setInterval(tick,1000);
+const reasons=[
+"I LOVE YOUR THINKING",
+"I LOVE YOUR MINDSET",
+"I LOVE YOUR ATTITUDE",
+"I LOVE YOUR WALK",
+"I LOVE THE WAY U LOVE ME",
+"I LOVE THE WAY U UNDERSTAND ME",
+"I LOVE THE WAY U SUPPORT ME",
+"I LOVE THE WAY U CONSOLE ME",
+"I LOVE YOUR EYES",
+"I LOVE YOUR SMILE",
+"I LOVE YOUR LAUGH",
+"I LOVE YOUR STYLE",
+"I LOVE YOUR SOUL",
+"I LOVE YOUR PRESENCE",
+"I LOVE US MATKULIYE",
+"I LOVE YOU SWEETHEART"
+];
+const rg=document.getElementById('reasons');reasons.forEach((r,i)=>{const b=document.createElement('button');b.className='reason';b.setAttribute('aria-expanded','false');b.innerHTML='✧<span>Thing '+(i+1)+'</span>';b.onclick=()=>{const open=b.classList.toggle('open');b.setAttribute('aria-expanded',String(open));b.innerHTML=open?'♡<span>'+r+'</span>':'✧<span>Thing '+(i+1)+'</span>'};rg.appendChild(b)});
+const letters=[
+["WHEN YOU MISS ME","Hi Babyyy, ik i am not physically with you and you are missing me a lot and I am too, always missing you, lost in ur thoughts always. But dont be sad dear, as I am always with you. Just close your eyes and feel me; i am in ur heart, protecting you from this outer world, and you are absolutely safe in my arms. Just feel a warm and a long hug from your hubby, a hug that is tight, warm and cozy, making u feel calm and relaxed. Slowly but gradually u are losing your grip now and slowly you are dissolving in me, and u got ur way to my heart. There is your home, where you can do whatever you want to. It's just you and me and no other disturbance or noise, just us and our dreams, babyy."],
+["WHEN YOU FEEL LOW","Hey Sweetheart, ik you are feeling low right now but dont worry, i gotch u sweety. Come and sit with me and give me a tight hug and let ur face rest on my shoulder while hugging me. Its okay sweetheart to feel low sometimes; not every day is a perfect day, but we can always make it better. Dont take too much stress for anything. Ik you and I completely trust you. Maybe idk what are you dealing with right now, but what ik is: it's you. Ik that u can do it, u will figure it out, and wohoo, u can and u will. Always remember these 2 things sweety: 1. 4 log kya sochenge agar ye bhi tum hee sochoge tou woh kya sochenge. 2. You were born to control the storms; dont act like that rain hurts you."]
+];
+const eg=document.getElementById('envelopes'),letter=document.getElementById('letter');letters.forEach(([title,body])=>{const b=document.createElement('button');b.className='env';b.innerHTML='<span class="ico">✉</span>'+title+'<small>Tap to open</small>';b.onclick=()=>{letter.innerHTML='<h3>'+title+'</h3><p>'+body+'</p>';letter.classList.add('show');letter.scrollIntoView({behavior:'smooth',block:'nearest'})};eg.appendChild(b)});
+const wishes=[
+"I wish to spend my entire life with you, not only this life but all my life. I want to be with you till eternity.",
+"I wish to see you always happy and smiling, with only happy tears.",
+"I wish you to become successful so that you can fulfil all your dreams and achieve your definition of success.",
+"I wish ki kabhi bhi tumhe mujhe aur humare is pyaar ko aur humari family ko kabhi kisi ki nazar naa lage.",
+"I wish you can get the love and happiness that you deserve and you never get to know what sadness is, what sorrow is.",
+"I wish ki tum hamesha hasti raho, bacho ki trah jhumti raho, masti krti raho aur thumara ye spark kabhi fade naa ho.",
+"I wish ki kash tumara ye rona band ho jai, ye aasu ki motar gayab ho jai."
+];
+const sky=document.getElementById('sky'),skymsg=document.getElementById('skymsg'),coords=[[18,28],[35,58],[50,20],[66,56],[82,28],[25,78],[73,17]];coords.forEach((p,i)=>{const d=document.createElement('button');d.className='dot';d.style.left=p[0]+'%';d.style.top=p[1]+'%';d.setAttribute('aria-label','Reveal wish '+(i+1));d.onclick=()=>{skymsg.textContent=wishes[i]};sky.appendChild(d)});
+document.getElementById('wish').onclick=()=>document.getElementById('wishnote').classList.toggle('show');
+
+</script>
+</body>
+</html>
